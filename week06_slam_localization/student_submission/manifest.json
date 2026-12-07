@@ -1,0 +1,35 @@
+{
+  "files": {
+    "autosave/responses.json": "ced26f9f594e9c0c40a2d73bf9a32809bdd1da64a26c4dfa047af39a14644c3c",
+    "autosave/responses.md": "d67d08f675339867b1a5e0c3ba2bcac2c0c1baa68bffd461982675c798903fc2",
+    "final_reflection.md": "26ff12d1dbc4c93702f32871c6cce1cc9f32eaee45410dcad16988c0599462e6",
+    "final_synthesis.md": "2c4f7a8a6e7fcc8844cdd235fced53e42a665d658a928f2fcb76928361a1ba00",
+    "mission_1/analysis.json": "b79444be7ebf98b676bd1272362e359b8c1f48927b6e809f6674eb9f8f05a70d",
+    "mission_1/evidence.json": "8a817a1d6a01e151bd63a1d37dc21add0cb18a3de43014732d0615ad0e911cb1",
+    "mission_1/explanation.md": "feacc919f9276e355d69927c5c7fbd761d08446ba0e08f1e6cc7a3d9dde60aae",
+    "mission_1/map.pgm": "9ca0cf2458da1fdeadb5e47755253dd1adef07d2c12b8dc51067fbddb9da61f4",
+    "mission_1/map.yaml": "8de74963df422b5ba4bebe073577d49f43d5638ece298350a30141b494ad0082",
+    "mission_1/rviz_screenshot.png": "320ffbd871103a2f77f1ee7f99baf03c7bb57934bebbcd162c8fd4f73d33fcd4",
+    "mission_1/submission.json": "d64ebfc85ce15fcf6c156a285da4dd51c0c67952f10626130a8f0fe3fa491663",
+    "mission_2/analysis.json": "0cb255b62d83706507bd1ee09c4fe26d14e3ec6b3ce04d57ea0c97bb2d79b43f",
+    "mission_2/evidence.json": "8445c35800b5988281a2ba02560cea647c4b44cc8b16f8b53f9579f26e6769d8",
+    "mission_2/explanation.md": "ca894ec4ec2605e063d225f73e081fa7a6902717e3eea250ab70cdf5db3b8cc2",
+    "mission_2/map.pgm": "88f76c8ae2ad54ffc68569c69957f055350c5061b61b9d04617d3ff06d86fc0b",
+    "mission_2/map.yaml": "e917ea117a236e10171db69250ab4aeeb269649f9263a9922380a2939cf4073f",
+    "mission_2/rviz_screenshot.png": "e080c0f66de6ae0057b323f9bb8a98c9a10297bd6f4c8e326d2d10da05923ff0",
+    "mission_2/submission.json": "94fd5bc673c772bbde8caf5c2ea34bea03d241a357f17206a050bf77495a3dc9",
+    "student.json": "698a5b1f7d2ab42b5e8d6b8209816115dbe20c0314089269c1413bc7e72729f8"
+  },
+  "generated_at": "2026-10-24T03:29:29.122896+00:00",
+  "lab_id": "week06_slam_localization",
+  "mission_signatures": {
+    "mission_1": "5a3b07a93bb2fd62",
+    "mission_2": "b0ded5f23731f627"
+  },
+  "response_signature": "4c17795fef95c751",
+  "schema_version": 2,
+  "student": {
+    "email": "amaya.mangual74@login.cuny.edu",
+    "name": "Amaya Mangual"
+  }
+}

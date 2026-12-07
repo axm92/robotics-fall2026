@@ -1,0 +1,66 @@
+{
+  "artifact_hashes": {
+    "analysis.json": "0cb255b62d83706507bd1ee09c4fe26d14e3ec6b3ce04d57ea0c97bb2d79b43f",
+    "evidence.json": "8445c35800b5988281a2ba02560cea647c4b44cc8b16f8b53f9579f26e6769d8",
+    "explanation.md": "ca894ec4ec2605e063d225f73e081fa7a6902717e3eea250ab70cdf5db3b8cc2",
+    "map.pgm": "88f76c8ae2ad54ffc68569c69957f055350c5061b61b9d04617d3ff06d86fc0b",
+    "map.yaml": "e917ea117a236e10171db69250ab4aeeb269649f9263a9922380a2939cf4073f",
+    "rviz_screenshot.png": "e080c0f66de6ae0057b323f9bb8a98c9a10297bd6f4c8e326d2d10da05923ff0"
+  },
+  "evidence": {
+    "state_signature": "b0ded5f23731f627",
+    "strategy_1": {
+      "captured_at": "2026-10-22T06:05:11.421875+00:00",
+      "duration_minutes": 15.0,
+      "map_image": "map.pgm",
+      "map_yaml": "map.yaml",
+      "metrics": {
+        "border_contact_fraction": 0.00851063829787234,
+        "free_fraction": 0.32687286937723453,
+        "height": 285,
+        "known_fraction": 0.36043069759707325,
+        "largest_component_cells": 1009,
+        "map_area_m2": 300.675,
+        "occupied_components": 239,
+        "occupied_fraction": 0.033557828219838694,
+        "resolution": 0.05,
+        "speckle_fraction": 0.06318136769078295,
+        "unknown_fraction": 0.6395693024029268,
+        "width": 422
+      },
+      "quality_score": 64.9,
+      "schema_version": 1,
+      "strategy": "interior_random_wander",
+      "world_id": "turtlebot3_house"
+    },
+    "strategy_2": {
+      "captured_at": "2026-10-23T21:10:22.741135+00:00",
+      "duration_minutes": 20.0,
+      "map_image": "map.pgm",
+      "map_yaml": "map.yaml",
+      "metrics": {
+        "border_contact_fraction": 0.23622047244094488,
+        "free_fraction": 0.5831238835933672,
+        "height": 213,
+        "known_fraction": 0.6296296296296297,
+        "largest_component_cells": 955,
+        "map_area_m2": 158.15250000000003,
+        "occupied_components": 50,
+        "occupied_fraction": 0.046505746036262466,
+        "resolution": 0.05,
+        "speckle_fraction": 0.013936097892590074,
+        "unknown_fraction": 0.37037037037037035,
+        "width": 297
+      },
+      "quality_score": 86.4,
+      "schema_version": 1,
+      "strategy": "left_and_under_tables",
+      "world_id": "turtlebot3_house"
+    }
+  },
+  "lab_id": "week06_slam_localization",
+  "mission_id": "mission_2",
+  "saved_at": "2026-10-24T03:07:32.936464+00:00",
+  "schema_version": 2,
+  "state_signature": "b0ded5f23731f627"
+}

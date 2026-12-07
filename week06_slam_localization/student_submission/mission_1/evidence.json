@@ -1,0 +1,27 @@
+{
+  "analysis": {
+    "captured_at": "2026-10-22T06:05:11.421875+00:00",
+    "duration_minutes": 15.0,
+    "map_image": "map.pgm",
+    "map_yaml": "map.yaml",
+    "metrics": {
+      "border_contact_fraction": 0.00851063829787234,
+      "free_fraction": 0.32687286937723453,
+      "height": 285,
+      "known_fraction": 0.36043069759707325,
+      "largest_component_cells": 1009,
+      "map_area_m2": 300.675,
+      "occupied_components": 239,
+      "occupied_fraction": 0.033557828219838694,
+      "resolution": 0.05,
+      "speckle_fraction": 0.06318136769078295,
+      "unknown_fraction": 0.6395693024029268,
+      "width": 422
+    },
+    "quality_score": 64.9,
+    "schema_version": 1,
+    "strategy": "interior_random_wander",
+    "world_id": "turtlebot3_house"
+  },
+  "state_signature": "5a3b07a93bb2fd62"
+}
