@@ -1,0 +1,14 @@
+{
+  "lab": "week12_responsible_robotics",
+  "schema": 3,
+  "sha256": {
+    "final_reflection.md": "0f2337c11b2e78a55596c8da57fd7ee22cea3e8b3336fcfc89fbd29c215d29f4",
+    "mission_1/case_requirement_and_checks.json": "7bac011eb1e76a20cc2fca5730aebb86fdb9be2fb056032abcad88e884c7592d",
+    "mission_1/safeguard.py": "9f2eae0cfa7b8b25e2b0378b6f03c2d470f36057748fecc12b376bd2cee52c8b",
+    "mission_2/evaluation_and_review.json": "a06d493d0a8aa0730c9ea9b566b56d77d1e43433a1f0140f0f68a83cbf5c8706",
+    "mission_2/reviewed_safeguard.py": "836ea3b1f04ff4c2bc44182b40515f4bd32c7e00913c11ec2d1156ecbeebb466",
+    "revision_history.json": "b944962ab109e60b4ba3794b52837e8a12f28b1e10f619ebd9037ca9f55ebdcb",
+    "student.json": "ce89a536a1cf23e461fbf52edfb8e8f6f41ac85645aa193cd7def8c373c27b06",
+    "technical_synthesis.md": "b5b901c88b3b3c3c6751f702b0dc24c4b999782881146ea3dda6756d3be7419e"
+  }
+}
